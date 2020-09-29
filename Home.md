@@ -1,14 +1,16 @@
-Welcome to the Airport_JAVA_2020B wiki!
+# Welcome to the Airport_JAVA_2020B wiki!
 
 Airport Development tools [course] 2020 SemB 
 
-![output](https://pasteboard.co/21804413-b7de-42a6-8f61-6bf730c73e12)
 
-[example video](https://youtu.be/w5ZjaFtOiJI)
-
-https://youtu.be/wPyE7_Ox_Cs
+![](https://github.com/ShahaRaz/Airport_JAVA_2020B/blob/master/Previews/WhatsApp%20Image%202020-09-29%20at%2012.20.35.jpeg)
 
 
+[ExampleVid](https://youtu.be/wPyE7_Ox_Cs)
+
+
+
+## **Screenshots & GIFS Examples:**
 
 AutoAdd Flights:
 
@@ -48,9 +50,7 @@ Browser Example 3:
 ![](https://github.com/ShahaRaz/Airport_JAVA_2020B/blob/master/Previews/WhatsApp%20Image%202020-09-29%20at%2011.54.04.jpeg)
 
 
-Browser Example 4:
 
-![](https://github.com/ShahaRaz/Airport_JAVA_2020B/blob/master/Previews/WhatsApp%20Image%202020-09-29%20at%2012.20.35.jpeg)
 
 
 
